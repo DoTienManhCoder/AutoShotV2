@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+
+# Local environments
+.env
+.venv/
+venv/
+
+# Training and inference artifacts
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.partial.pkl
+*.pid
+*.log
+
+*_checkpoints/
+*_cache/
+*.parts/
+logs/
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
